@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería Completa - Mi Escuela</title>
+    <link rel="stylesheet" href="estilos.css"> <style>
+        .contenedor-galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .contenedor-galeria img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .boton-volver {
+            display: inline-block;
+            margin: 20px;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Álbum de Fotos Escolar</h1>
+    <a href="index.html" class="boton-volver">⬅ Volver a la página principal</a>
+
+    <div class="contenedor-galeria">
+        <img src="imagenes/img1.jpg" alt="Ceremonia">
+        <img src="imagenes/img2.jpg" alt="Laboratorio">
+        <img src="imagenes/img3.jpg" alt="Cancha de futbol">
+        <img src="imagenes/img4.jpg" alt="Biblioteca">
+        </div>
+
+</body>
+</html>
